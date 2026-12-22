@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>🛡️ SafeCampus</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+        </div>
+    </nav>
+
+    <div class="portal-container">
+
+        <h1>Student Emergency Portal</h1>
+
+        <p>Register and access emergency information.</p>
+
+        <div class="form-card">
+
+            <h2>Student Information</h2>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Student Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div>
+                        <label>Student ID</label>
+                        <input type="text" id="studentId" required>
+                    </div>
+
+                    <div>
+                        <label>Department</label>
+                        <input type="text" id="department" required>
+                    </div>
+
+                    <div>
+                        <label>Blood Group</label>
+                        <select id="blood" required>
+                            <option value="">Select Blood Group</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Student Phone</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+
+                    <div>
+                        <label>Medical Conditions / Allergies</label>
+                        <input type="text" id="medical">
+                    </div>
+
+                    <div>
+                        <label>Emergency Contact Name</label>
+                        <input type="text" id="contactName" required>
+                    </div>
+
+                    <div>
+                        <label>Emergency Contact Number</label>
+                        <input type="tel" id="contactPhone" required>
+                    </div>
+
+                    <div class="full">
+                        <label>Residential Address</label>
+                        <textarea id="address"></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit">Save Information</button>
+
+            </form>
+
+        </div>
+
+        <div class="records">
+
+            <h2>Access Student Records</h2>
+
+            <input type="text" id="search"
+            placeholder="Search by student name or ID">
+
+            <div id="studentList"></div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SafeCampus | Student Safety Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
